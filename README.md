@@ -1,20 +1,17 @@
-# micro plugin template
+# `wc` - micro plugin
 
-A template for a plugin for the [micro][micro-github] editor.
+A [micro][micro-github] editor plugin that counts words, lines and characters.
 
-## Usage
+---
 
-1. Use this template to quickly initialize a repository.
+## Installation
 
-2. Clone the repo and symlink it into the micro's plugins folder (`~/.config/micro/plug/`)
+1. Clone the repository into micro's plugin folder (`~/.config/micro/plug/`)
+2. micro will load the plugin automatically the next time it initializes.
+3. Run the `wc` command in micro; with or without an active selection.
 
-    > `TIP`: You can clone it directly into the plugins folder.
-
-3. Find and Replace the placeholders:
-    - `wc`
-    - `Shresht7`
-
-4. Start working on your plugin. Your plugin will be loaded by Micro automatically.
+> [!TIP]
+> To view the built-in help documentation, run `help wc` in micro.
 
 ## Development
 
