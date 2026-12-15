@@ -4,6 +4,7 @@ VERSION = "0.1.0"
 local micro = import("micro")
 local config = import("micro/config")
 local util = import("micro/util")
+local utf8 = import("unicode/utf8")
 
 -- =====
 -- COUNT
@@ -54,7 +55,7 @@ local function countCommand(bp)
 
     lines = countLines(text)
     words = countWords(text)
-    chars = #text
+    chars = utf8.RuneCountInString(text)
 
     micro.InfoBar():Message(
         string.format("[%s] Words: %d | Lines: %d | Chars: %d", scope, words, lines, chars)
