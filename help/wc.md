@@ -1,7 +1,7 @@
 # `wc` Plugin
 
-This plugin adds a simple count command.
+Counts words, lines, and characters in the current buffer or active selection.
 
-```
-> wc
-```
+## Commands
+
+* `wc`: Displays the word, line, and character count in the InfoBar. If text is selected, counts only the selection; otherwise counts the entire buffer.
