@@ -64,5 +64,9 @@ end
 
 --- Plugin Initialization
 function init()
+    -- Commands
     config.MakeCommand("wc", countCommand, config.NoComplete)
+
+    -- Help
+    config.AddRuntimeFile("wc", config.RTHelp, "help/wc.md")
 end
