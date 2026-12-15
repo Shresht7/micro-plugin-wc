@@ -20,6 +20,5 @@ end
 
 --- Plugin Initialization. Called after buffers are ready
 function init()
-    config.MakeCommand("hello", helloCommand, config.NoComplete)
-    config.TryBindKey("Ctrl-r", "lua:hello.helloCommand", true)
+    config.MakeCommand("wc", helloCommand, config.NoComplete)
 end
