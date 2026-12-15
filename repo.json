@@ -1,7 +1,7 @@
 {
     "Name": "wc",
     "Description": "A template for a micro plugin",
-    "Website": "https://github.com/Shresht7/wc",
+    "Website": "https://github.com/Shresht7/micro-plugin-wc",
     "Tags": [
         "template",
         "tools"
@@ -9,7 +9,7 @@
     "Versions": [
         {
             "Version": "0.1.0",
-            "Url": "https://github.com/Shresht7/wc/archive/v0.1.0.zip",
+            "Url": "https://github.com/Shresht7/micro-plugin-wc/archive/v0.1.0.zip",
             "Require": {
                 "micro": ">=2.0.0"
             }
