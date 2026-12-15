@@ -20,6 +20,15 @@ local function countWords(text)
     return count
 end
 
+--- Counts the number of lines in the given text
+---@param text string
+---@return integer
+local function countLines(text)
+    if #text == 0 then return 0 end
+    local _, count = string.gsub(text, "\n", "")
+    return count + 1
+end
+
 -- ========
 -- COMMANDS
 -- ========
@@ -27,15 +36,25 @@ end
 --- Command to count words, lines, and chars
 --- @param bp BufPane The current buffer pane
 local function countCommand(bp)
-    local buf = bp.Buf
-    local text = util.String(buf:Bytes())
+    local cursor = bp.Cursor
+    local text = ""
+    local words, lines, chars = 0, 0, 0
+    local scope = "Buffer"
 
-    local words = countWords(text)
-    local lines = buf:LinesNum()
-    local chars = #text
+    if cursor:HasSelection() then
+        scope = "Selection"
+        text = util.String(cursor:GetSelection())
+    else
+        local buf = bp.Buf
+        text = util.String(buf:Bytes())
+    end
+
+    lines = countLines(text)
+    words = countWords(text)
+    chars = #text
 
     micro.InfoBar():Message(
-        string.format("Words: %d | Lines: %d | Chars: %d", words, lines, chars)
+        string.format("[%s] Words: %d | Lines: %d | Chars: %d", scope, words, lines, chars)
     )
 end
 
