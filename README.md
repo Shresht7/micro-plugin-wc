@@ -13,27 +13,6 @@ A [micro][micro-github] editor plugin that counts words, lines and characters.
 > [!TIP]
 > To view the built-in help documentation, run `help wc` in micro.
 
-## Development
-
-> [!TIP]
-> When developing with VS Code, you can use the [Lua extension][Lua-Extension] and the [`micro-plugin-dev`][micro-plugin-dev] library so that you're are not developing in the dark. It helps with intellisense, auto-complete and docs.
->
-> Clone the [`micro-plugin-dev`][micro-plugin-dev] repo somewhere.
-> ```sh
-> git clone https://github.com/Shresht7/micro-plugin-dev.git ~/.config/micro/micro-plugin-dev
-> ```
-> Install and enable the [Lua Extension][Lua-Extension] in VS Code.
->
-> Then point your `Lua.workspace.library` setting in [`.vscode/settings.json`](.vscode/settings.json) to it. 
->
-> ```json
-> {
->   "Lua.workspace.library": [
->       "~/.config/micro/micro-plugin-dev"
->   ]
-> }
-> ```
-
 ---
 
 ## Reference
