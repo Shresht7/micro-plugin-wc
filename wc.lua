@@ -25,8 +25,11 @@ end
 ---@return integer
 local function countLines(text)
     if #text == 0 then return 0 end
-    local _, count = string.gsub(text, "\n", "")
-    return count + 1
+    local count = 0
+    for _ in string.gmatch(text, "[^\n]+") do
+        count = count + 1
+    end
+    return count
 end
 
 -- ========
