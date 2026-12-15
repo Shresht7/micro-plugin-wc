@@ -1,0 +1,18 @@
+{
+    "Name": "___PLACEHOLDER_PLUGIN_NAME___",
+    "Description": "A template for a micro plugin",
+    "Website": "https://github.com/___PLACEHOLDER_GITHUB_OWNER___/___PLACEHOLDER_PLUGIN_NAME___",
+    "Tags": [
+        "template",
+        "tools"
+    ],
+    "Versions": [
+        {
+            "Version": "0.1.0",
+            "Url": "https://github.com/___PLACEHOLDER_GITHUB_OWNER___/___PLACEHOLDER_PLUGIN_NAME___/archive/v0.1.0.zip",
+            "Require": {
+                "micro": ">=2.0.0"
+            }
+        }
+    ]
+}
